@@ -1,11 +1,12 @@
 {
-  "name": "Abhi-marketing-agency",
+  "name": "abhi-marketing-agency",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
     "start": "next start",
+    "postinstall": "prisma generate",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "prisma:generate": "prisma generate",
