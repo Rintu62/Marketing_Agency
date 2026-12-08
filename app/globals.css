@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ========================================================================
+     BRAND DESIGN TOKENS (LIGHT MODE)
+     Change --color-brand (and its variants) here to re-theme the entire site.
+     Values are space-separated RGB channels.
+     Current Primary: Deep Forest Green (#1F5D4A)
+     Current Accent:  Warm Terracotta   (#D9531E)
+     ======================================================================== */
+  --color-brand: 31 93 74;
+  --color-brand-dark: 22 69 54;
+  --color-brand-soft: 234 243 239;
+  --color-brand-ink: 31 93 74;
+  --color-brand-foreground: 255 255 255;
+
+  --color-accent: 217 83 30;
+  --color-accent-dark: 184 67 21;
+  --color-accent-soft: 252 238 232;
+
+  /* Neutrals */
+  --color-canvas: 250 249 246;
+  --color-card: 255 255 255;
+  --color-surface: 242 241 236;
+  --color-ink: 20 26 24;
+  --color-muted: 84 97 92;
+  --color-border: 226 229 226;
+
+  /* Soft Service / Value Card Tints */
+  --color-tint-mint: 227 239 234;
+  --color-tint-sand: 246 239 226;
+  --color-tint-clay: 248 234 227;
+  --color-tint-slate: 233 238 241;
+}
+
+.dark {
+  /* ========================================================================
+     BRAND DESIGN TOKENS (DARK MODE)
+     ======================================================================== */
+  --color-brand: 35 110 86;
+  --color-brand-dark: 27 88 68;
+  --color-brand-soft: 23 43 36;
+  --color-brand-ink: 98 205 168;
+  --color-brand-foreground: 255 255 255;
+
+  --color-accent: 235 104 52;
+  --color-accent-dark: 217 83 30;
+  --color-accent-soft: 52 31 24;
+
+  /* Dark Neutrals */
+  --color-canvas: 14 19 17;
+  --color-card: 22 29 26;
+  --color-surface: 29 38 34;
+  --color-ink: 241 245 243;
+  --color-muted: 162 176 170;
+  --color-border: 42 54 49;
+
+  /* Muted Dark Service Card Tints */
+  --color-tint-mint: 24 46 39;
+  --color-tint-sand: 46 40 28;
+  --color-tint-clay: 50 32 27;
+  --color-tint-slate: 28 39 45;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: rgb(var(--color-canvas));
+    color: rgb(var(--color-ink));
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  *:focus-visible {
+    outline: 2px solid rgb(var(--color-brand-ink));
+    outline-offset: 2px;
+  }
+}
+
+/* Vertical label utility for collapsed horizontal accordion panels */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Swiper custom pagination dots */
+.reviews-swiper .swiper-pagination {
+  position: relative;
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.reviews-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgb(var(--color-brand-ink) / 0.28);
+  opacity: 1;
+  transition: all 0.25s ease;
+  margin: 0 !important;
+}
+
+.reviews-swiper .swiper-pagination-bullet-active {
+  width: 24px;
+  background-color: rgb(var(--color-accent));
+  box-shadow: 0 0 0 4px rgb(var(--color-accent) / 0.18);
+}
