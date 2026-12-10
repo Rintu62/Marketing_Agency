@@ -73,10 +73,9 @@ export const siteConfig = {
     { label: "YouTube", href: "https://youtube.com", key: "youtube" },
   ],
   hero: {
-    badge: "Independent SEO & Growth Agency",
-    headline: "Grow Your Search Traffic & Revenue With Clarity",
-    description:
-      "We partner with ambitious teams to fix technical SEO bottlenecks, manage disciplined ad budgets, and build websites visitors trust.",
+    badge: "The Next Level Marketing your brand",
+    headline: "Connect Your Brand With Creators Your Audience Trusts",
+    description:"We match brands with the right creators, manage the collaboration end to end, and report what actually worked. No guesswork, no hidden fees.",
     primaryCta: { label: "Start Ranking Now", href: "/contact" },
     secondaryCta: { label: "Contact Now", href: "/services" },
     image: "/images/hero-strategist.jpg",
@@ -108,11 +107,11 @@ export const siteConfig = {
     { name: "Harborline", key: "harborline" },
   ],
   aboutIntro: {
-    badgeText: "BUILD A BRAND • GROW WITH ABHI • ",
-    heading: "Practical SEO & Digital Marketing Built for Real Growth.",
+    badgeText: "CREATORS • BRANDS • BETTER TOGETHER • ",
+    heading: "Good Partnerships Beat Loud Ads",
     description:
-      "No vanity dashboards or vague retainers. Our senior strategists work directly inside your analytics, search console, and ad accounts to turn steady search demand into qualified pipeline.",
-    ctaLabel: "Learn More",
+      "Brands want reach people believe. Creators want fair deals with brands they actually like. We sit in the middle, handle the matching, briefs, contracts and payments, so both sides can focus on the work.",
+    ctaLabel: "Know More About Us",
     ctaHref: "/about",
     leftCreator: {
       name: " Kanahya Luthra",
@@ -134,19 +133,19 @@ export const siteConfig = {
     },
   },
   servicesSection: {
-    heading: "Popular Digital Marketing Services to Build Your Business",
+    heading: "What We Do for Brands and Creators",
     subtitle:
-      "Four core disciplines executed under one roof so your search, paid, social, and website efforts reinforce each other.",
+      "Four services, one team, so your collaboration doesn't fall apart between handoffs.",
     ctaLabel: "View More Services",
     ctaHref: "/services",
   },
   services: [
     {
-      slug: "search-engine-optimization",
-      title: "Search Engine Optimization (SEO)",
-      shortTitle: "Search Engine Optimization (SEO)",
+      slug: "Creator Discovery & Matching",
+      title: "Creator Discovery & Matching",
+      shortTitle: "Search Engine Optimization",
       shortDescription:
-        "Technical audits, keyword architecture, and editorial content that win durable page-one rankings without gimmicks.",
+        "We shortlist creators by niche, audience and past work, not just follower count.",
       fullDescription:
         "Our SEO practice pairs deep technical engineering with intent-driven content. We clean up crawl waste, structure topic clusters around buyer searches, and earn relevant authority links so organic traffic compounds month over month.",
       tint: "clay",
@@ -371,7 +370,7 @@ export const siteConfig = {
     },
   ] satisfies ServiceItem[],
   valueSection: {
-    heading: "Tailored Solutions, Proven Results, and Dependable Service",
+    heading: "Every Collaboration Starts With a Clear Goal",
     subtitle:
       "Every engagement starts with your unit economics, customer acquisition targets, and a realistic 90-day roadmap.",
     mainCard: {
@@ -400,9 +399,9 @@ export const siteConfig = {
     },
   },
   benefitsSection: {
-    heading: "Benefits of SEO & Digital Marketing",
+    heading: "Why Brands and Creators Work With Us",
     subtitle:
-      "Explore how each discipline works together to build steady traffic, stronger authority, and predictable lead flow.",
+      "Everything needed for a collaboration, under one roof.",
     panels: [
       {
         id: "web-design",
@@ -470,13 +469,13 @@ export const siteConfig = {
     ] satisfies BenefitPanel[],
   },
   testimonialsSection: {
-    heading: "What Our Clients Say on Google Reviews",
+    heading: "What Our Partners Say",
     subtitle:
       "Hear directly from founders and marketing leads who partnered with Abhi for search, paid media, and web builds.",
     items: [
       {
         id: "review-1",
-        name: "Daniel Mercer",
+        name: "Rigu",
         role: "VP of Marketing",
         company: "Clearwater Logistics",
         quote:
@@ -486,7 +485,7 @@ export const siteConfig = {
         photoAlt: "Portrait of Clearwater Logistics marketing team member",
       },
       {
-        id: "review-2",
+        id: "rishu",
         name: "Hannah Lindqvist",
         role: "Founder",
         company: "Timberline Goods",
@@ -497,7 +496,7 @@ export const siteConfig = {
         photoAlt: "Portrait of Timberline Goods client partner",
       },
       {
-        id: "review-3",
+        id: "shubham",
         name: "Priya Nair",
         role: "Head of Growth",
         company: "Fieldwork Software",
@@ -508,7 +507,7 @@ export const siteConfig = {
         photoAlt: "Portrait of Fieldwork Software growth lead",
       },
       {
-        id: "review-4",
+        id: "ridham",
         name: "Marcus Thorne",
         role: "Managing Partner",
         company: "Harborline Advisory",
@@ -528,7 +527,7 @@ export const siteConfig = {
   contactSection: {
     heading: "Get In Touch With Us Today",
     subtitle:
-      "Have a question about SEO, paid search, or a site rebuild? Send us a note and a senior strategist will reply within one business day.",
+      "Tell us if you're a brand or a creator. We'll reply within [1-2] business days.",
     infoTitle: "Contact Info",
     infoDescription:
       "Tell us what you are trying to grow and where things feel stuck. No high-pressure sales pitch—just a practical conversation.",
