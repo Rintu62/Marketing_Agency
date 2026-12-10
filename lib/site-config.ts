@@ -51,12 +51,12 @@ export const siteConfig = {
     tagline: "Search, Paid Media & Web Studio",
     description:
       "We help B2B and consumer brands earn compounding organic traffic, profitable paid acquisition, and faster conversion-focused websites.",
-    foundedYear: 2019,
-    addressLine1: "412 Congress Ave, Suite 900",
-    addressLine2: "Austin, TX 78701",
-    fullAddress: "412 Congress Ave, Suite 900, Austin, TX 78701",
-    phones: ["+1 (512) 555-0148", "+1 (512) 555-0192"],
-    emails: ["hello@Abhidigital.co", "projects@Abhidigital.co"],
+    foundedYear: 2023,
+    addressLine1: "NH 39, Daltonganj",
+    addressLine2: "Ranchi,822113",
+    fullAddress: "Naudiha Bazar, Ranchi(Jharkand), 834001",
+    phones: ["+91 8235413430", "+91 9341408181"],
+    emails: ["", "projects@Abhidigital.co"],
     hours: "Mon – Fri, 9:00 AM – 6:00 PM CST",
   },
   navLinks: [
