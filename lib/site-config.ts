@@ -56,7 +56,7 @@ export const siteConfig = {
     addressLine2: "Ranchi,822113",
     fullAddress: "Naudiha Bazar, Ranchi(Jharkand), 834001",
     phones: ["+91 8235413430", "+91 9341408181"],
-    emails: ["", "projects@Abhidigital.co"],
+    emails: ["", "abhaybusiness095@gmail.com"],
     hours: "Mon – Fri, 9:00 AM – 6:00 PM CST",
   },
   navLinks: [
