@@ -29,7 +29,7 @@ export default function ServicesPage() {
             Our Capabilities
           </span>
           <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
-            Focused Digital Marketing Services That Compound
+            Digital Growth Services Built Around <span className="text-orange-500">Creators</span>
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
             Choose a single discipline to fix an immediate bottleneck, or pair search, paid media, and web design under one senior team.

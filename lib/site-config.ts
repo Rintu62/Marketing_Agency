@@ -133,7 +133,7 @@ export const siteConfig = {
     },
   },
   servicesSection: {
-    heading: "What We Do for Brands and Creators",
+    heading: "What We Do for Brands  and Creators",
     subtitle:
       "Four services, one team, so your collaboration doesn't fall apart between handoffs.",
     ctaLabel: "View More Services",
@@ -143,9 +143,9 @@ export const siteConfig = {
     {
       slug: "Creator Discovery & Matching",
       title: "Creator Discovery & Matching",
-      shortTitle: "Search Engine Optimization",
+      shortTitle: "Influencer Marketing",
       shortDescription:
-        "We shortlist creators by niche, audience and past work, not just follower count.",
+        "Research-backed campaigns that put your brand in front of creators your audience already trusts. Small or big, we pick the creator who fits your goal.",
       fullDescription:
         "Our SEO practice pairs deep technical engineering with intent-driven content. We clean up crawl waste, structure topic clusters around buyer searches, and earn relevant authority links so organic traffic compounds month over month.",
       tint: "clay",
