@@ -46,7 +46,7 @@ export interface TestimonialItem {
 
 export const siteConfig = {
   company: {
-    name: "Abhi",
+    name: "Abhi Media",
     legalName: "Abhi Digital Marketing LLC",
     tagline: "Search, Paid Media & Web Studio",
     description:

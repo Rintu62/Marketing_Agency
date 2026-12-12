@@ -13,23 +13,24 @@ export const metadata: Metadata = {
 
 const leadership = [
   {
-    name: "Ben Stokes",
-    role: "Co-Founder & Principal SEO",
-    bio: "11 years leading technical SEO migrations and organic growth programs for B2B SaaS and multi-location brands.",
+    name: "Abhay ",
+    role: "Co-Founder",
+    bio: "2+ years Youtuber and social media & influenece marketing.",
     image: "/images/team-member-1.jpg",
   },
   {
-    name: "Sarah Thornton",
-    role: "Head of Paid Acquisition",
-    bio: "Manages disciplined Google, Microsoft, and LinkedIn ad budgets focused on pipeline attribution rather than vanity clicks.",
+    name: "RiGu",
+    role: "Founder & Design & Web Engineering Lead",
+    bio: "1+ year / Builds fast, accessible Next.js marketing websites designed around clear buyer journeys and measurable conversion lifts.",
     image: "/images/team-member-2.jpg",
   },
-  {
-    name: "Rakshita Yadav",
-    role: "Design & Web Engineering Lead",
-    bio: "Builds fast, accessible Next.js marketing websites designed around clear buyer journeys and measurable conversion lifts.",
-    image: "/images/team-member-3.jpg",
-  },
+  // {
+  //   name: "Rigu",
+  //   role: "Design & Web Engineering Lead",
+  //   bio: "Builds fast, accessible Next.js marketing websites designed around clear buyer journeys and measurable conversion lifts.",
+  //   image: "/images/team-member-3.jpg",
+  // },
+  
 ];
 
 const principles = [
