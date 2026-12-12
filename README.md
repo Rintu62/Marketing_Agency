@@ -1,4 +1,4 @@
-# Kestrel — Marketing Agency Website
+# abhi - Marketing Agency Website
 
 Production-ready marketing agency website built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Swiper.js**, **React Hook Form + Zod**, **Prisma ORM (PostgreSQL)**, **Resend / Nodemailer SMTP**, **Cloudflare Turnstile**, and **MDX**.
 
