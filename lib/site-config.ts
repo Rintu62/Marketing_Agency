@@ -149,7 +149,7 @@ export const siteConfig = {
       fullDescription:
         "Our SEO practice pairs deep technical engineering with intent-driven content. We clean up crawl waste, structure topic clusters around buyer searches, and earn relevant authority links so organic traffic compounds month over month.",
       tint: "clay",
-      iconKey: "influencer",
+      iconKey: "web",
       featuredOnHome: true,
       timeline: "3–6 months for compounding traction",
       deliverables: [
@@ -187,7 +187,7 @@ export const siteConfig = {
       fullDescription:
         "Paid media works best when waste is cut ruthlessly. We rebuild bloated ad accounts around exact-match buyer intent, negative keyword hygiene, dedicated landing pages, and weekly bid calibration.",
       tint: "slate",
-      iconKey: "",
+      iconKey: "web",
       featuredOnHome: true,
       timeline: "First qualified leads within 14 days",
       deliverables: [
@@ -225,7 +225,7 @@ export const siteConfig = {
       fullDescription:
         "We turn scattered social profiles into a steady distribution engine. From founder thought leadership on LinkedIn to product storytelling on Instagram, every post has a clear audience and measurable goal.",
       tint: "sand",
-      iconKey: "handshake",
+      iconKey: "web",
       featuredOnHome: true,
       timeline: "Monthly sprint cycles",
       deliverables: [
