@@ -32,7 +32,8 @@ export default function ServicesPage() {
             Digital Growth Services Built Around <span className="text-orange-500">Creators</span>
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
-            Choose a single discipline to fix an immediate bottleneck, or pair search, paid media, and web design under one senior team.
+            We help brands find creators their audience trusts, and help creators turn their influence into lasting careers. 
+            Pick one service or let us handle it end to end.
           </p>
         </div>
       </section>

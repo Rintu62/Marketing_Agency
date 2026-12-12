@@ -141,22 +141,22 @@ export const siteConfig = {
   },
   services: [
     {
-      slug: "Creator Discovery & Matching",
-      title: "Creator Discovery & Matching",
+      slug: "Influencer Marketing",
+      title: "Influencer Marketing",
       shortTitle: "Influencer Marketing",
       shortDescription:
         "Research-backed campaigns that put your brand in front of creators your audience already trusts. Small or big, we pick the creator who fits your goal.",
       fullDescription:
         "Our SEO practice pairs deep technical engineering with intent-driven content. We clean up crawl waste, structure topic clusters around buyer searches, and earn relevant authority links so organic traffic compounds month over month.",
       tint: "clay",
-      iconKey: "seo",
+      iconKey: "influencer",
       featuredOnHome: true,
       timeline: "3–6 months for compounding traction",
       deliverables: [
-        "Full technical crawl, Core Web Vitals & schema implementation",
-        "Bottom-of-funnel keyword & competitor gap research",
-        "Monthly editorial briefs and on-page optimization",
-        "Transparent Search Console & pipeline attribution reporting",
+        "Careful creator matching",
+        "Full campaign handling, brief to post",
+        "Clear results and insights reports",
+    
       ],
       outcomes: [
         { label: "Avg. Organic Lead Lift", value: "+142%" },
@@ -179,22 +179,22 @@ export const siteConfig = {
       ],
     },
     {
-      slug: "pay-per-click-advertising",
-      title: "Pay-Per-Click (PPC) Advertising",
-      shortTitle: "Pay-Per-Click (PPC) Advertising",
+      slug: "Talent Management",
+      title: "Talent Management",
+      shortTitle: "Talent Management",
       shortDescription:
-        "Tightly structured Google and LinkedIn ad campaigns focused on lower acquisition costs and qualified sales calls.",
+        "We guide creators who are ready to level up, helping them build a strong brand, earn more from their audience and sign deals that take their careers forward.",
       fullDescription:
         "Paid media works best when waste is cut ruthlessly. We rebuild bloated ad accounts around exact-match buyer intent, negative keyword hygiene, dedicated landing pages, and weekly bid calibration.",
       tint: "slate",
-      iconKey: "ppc",
+      iconKey: "",
       featuredOnHome: true,
       timeline: "First qualified leads within 14 days",
       deliverables: [
-        "Google Search, Shopping & LinkedIn Ads account architecture",
-        "Ad copy testing and negative keyword pruning every week",
-        "Custom conversion tracking with offline CRM sync",
-        "Dedicated high-converting landing page wireframes",
+        "Smart brand deal negotiation",
+        "Career planning and growth",
+        "Content and ownership support",
+        
       ],
       outcomes: [
         { label: "Avg. CPA Reduction", value: "-31%" },
@@ -217,22 +217,22 @@ export const siteConfig = {
       ],
     },
     {
-      slug: "social-media-marketing",
-      title: "Social Media Marketing",
-      shortTitle: "Social Media Marketing",
+      slug: "Brand Strategy",
+      title: "Brand Strategy",
+      shortTitle: "Brand Strategy",
       shortDescription:
-        "Consistent editorial calendars, short-form creative, and paid social funnels that keep your brand top of mind.",
+        "We look past likes and views and build stories that bring real business results. Plan first, always.",
       fullDescription:
         "We turn scattered social profiles into a steady distribution engine. From founder thought leadership on LinkedIn to product storytelling on Instagram, every post has a clear audience and measurable goal.",
       tint: "sand",
-      iconKey: "social",
+      iconKey: "handshake",
       featuredOnHome: true,
       timeline: "Monthly sprint cycles",
       deliverables: [
-        "Channel strategy, voice guidelines & monthly content calendar",
-        "Custom carousel, short-form video, and static creative production",
-        "Community engagement and creator partnership outreach",
-        "Paid social retargeting sequences for warm website visitors",
+        "Social media planning",
+        "Finding the right audience",
+        "Results-focused execution",
+        
       ],
       outcomes: [
         { label: "Engagement Growth", value: "+185%" },
@@ -292,82 +292,82 @@ export const siteConfig = {
         },
       ],
     },
-    {
-      slug: "content-marketing",
-      title: "Content Marketing & Editorial",
-      shortTitle: "Content Marketing",
-      shortDescription:
-        "Research-backed articles, comparison guides, and case studies written by subject-matter writers.",
-      fullDescription:
-        "We interview your internal experts and turn real customer questions into authoritative articles, playbooks, and comparison pages that rank in search and support your sales team.",
-      tint: "sand",
-      iconKey: "content",
-      featuredOnHome: false,
-      timeline: "Ongoing monthly retainers",
-      deliverables: [
-        "Quarterly editorial roadmap mapped to buyer stages",
-        "Subject-matter interviews and original research briefs",
-        "Long-form guides, comparison pages, and customer case studies",
-        "Internal linking architecture and content refreshes",
-      ],
-      outcomes: [
-        { label: "Pipeline Assisted", value: "3.1x" },
-        { label: "Avg. Read Time", value: "4m 20s" },
-        { label: "Top-3 Rankings", value: "48+" },
-      ],
-      process: [
-        {
-          step: "Topic Discovery",
-          detail: "Combine sales call transcripts with search demand to pick high-impact topics.",
-        },
-        {
-          step: "Draft & Review",
-          detail: "Write accurate, plain-spoken drafts grounded in your real product proof.",
-        },
-        {
-          step: "Distribute & Refresh",
-          detail: "Repurpose key pieces for newsletters and keep winning pages updated quarterly.",
-        },
-      ],
-    },
-    {
-      slug: "analytics-and-cro",
-      title: "Analytics & Conversion Optimization",
-      shortTitle: "Analytics & CRO",
-      shortDescription:
-        "Clean GA4 tracking, heatmaps, and structured A/B experiments to convert more of the traffic you already have.",
-      fullDescription:
-        "Guesswork is expensive. We instrument reliable event tracking across forms, checkouts, and phone calls, then run disciplined landing-page experiments to raise conversion rates steadily.",
-      tint: "slate",
-      iconKey: "analytics",
-      featuredOnHome: false,
-      timeline: "2-week audit + monthly testing",
-      deliverables: [
-        "GA4, Tag Manager & server-side conversion event setup",
-        "Funnel drop-off and session recording diagnostics",
-        "Monthly hypothesis backlog and A/B split testing",
-        "Executive monthly revenue & lead-quality scorecard",
-      ],
-      outcomes: [
-        { label: "Form Completion Lift", value: "+38%" },
-        { label: "Tracking Accuracy", value: "99%" },
-        { label: "Tests Shipped", value: "4 / mo" },
-      ],
-      process: [
-        {
-          step: "Measurement Audit",
-          detail: "Verify every form, button, and revenue event fires cleanly without duplicates.",
-        },
-        {
-          step: "Friction Analysis",
-          detail: "Pinpoint where high-intent visitors hesitate or abandon key pages.",
-        },
-        {
-          step: "Controlled Tests",
-          detail: "Ship focused headline, layout, and offer tests backed by statistical confidence.",
-        },
-      ],
-    },
+    // {
+    //   slug: "content-marketing",
+    //   title: "Content Marketing & Editorial",
+    //   shortTitle: "Content Marketing",
+    //   shortDescription:
+    //     "Research-backed articles, comparison guides, and case studies written by subject-matter writers.",
+    //   fullDescription:
+    //     "We interview your internal experts and turn real customer questions into authoritative articles, playbooks, and comparison pages that rank in search and support your sales team.",
+    //   tint: "sand",
+    //   iconKey: "content",
+    //   featuredOnHome: false,
+    //   timeline: "Ongoing monthly retainers",
+    //   deliverables: [
+    //     "Quarterly editorial roadmap mapped to buyer stages",
+    //     "Subject-matter interviews and original research briefs",
+    //     "Long-form guides, comparison pages, and customer case studies",
+    //     "Internal linking architecture and content refreshes",
+    //   ],
+    //   outcomes: [
+    //     { label: "Pipeline Assisted", value: "3.1x" },
+    //     { label: "Avg. Read Time", value: "4m 20s" },
+    //     { label: "Top-3 Rankings", value: "48+" },
+    //   ],
+    //   process: [
+    //     {
+    //       step: "Topic Discovery",
+    //       detail: "Combine sales call transcripts with search demand to pick high-impact topics.",
+    //     },
+    //     {
+    //       step: "Draft & Review",
+    //       detail: "Write accurate, plain-spoken drafts grounded in your real product proof.",
+    //     },
+    //     {
+    //       step: "Distribute & Refresh",
+    //       detail: "Repurpose key pieces for newsletters and keep winning pages updated quarterly.",
+    //     },
+    //   ],
+    // },
+    // {
+    //   slug: "analytics-and-cro",
+    //   title: "Analytics & Conversion Optimization",
+    //   shortTitle: "Analytics & CRO",
+    //   shortDescription:
+    //     "Clean GA4 tracking, heatmaps, and structured A/B experiments to convert more of the traffic you already have.",
+    //   fullDescription:
+    //     "Guesswork is expensive. We instrument reliable event tracking across forms, checkouts, and phone calls, then run disciplined landing-page experiments to raise conversion rates steadily.",
+    //   tint: "slate",
+    //   iconKey: "analytics",
+    //   featuredOnHome: false,
+    //   timeline: "2-week audit + monthly testing",
+    //   deliverables: [
+    //     "GA4, Tag Manager & server-side conversion event setup",
+    //     "Funnel drop-off and session recording diagnostics",
+    //     "Monthly hypothesis backlog and A/B split testing",
+    //     "Executive monthly revenue & lead-quality scorecard",
+    //   ],
+    //   outcomes: [
+    //     { label: "Form Completion Lift", value: "+38%" },
+    //     { label: "Tracking Accuracy", value: "99%" },
+    //     { label: "Tests Shipped", value: "4 / mo" },
+    //   ],
+    //   process: [
+    //     {
+    //       step: "Measurement Audit",
+    //       detail: "Verify every form, button, and revenue event fires cleanly without duplicates.",
+    //     },
+    //     {
+    //       step: "Friction Analysis",
+    //       detail: "Pinpoint where high-intent visitors hesitate or abandon key pages.",
+    //     },
+    //     {
+    //       step: "Controlled Tests",
+    //       detail: "Ship focused headline, layout, and offer tests backed by statistical confidence.",
+    //     },
+    //   ],
+    // },
   ] satisfies ServiceItem[],
   valueSection: {
     heading: "Every Collaboration Starts With a Clear Goal",
