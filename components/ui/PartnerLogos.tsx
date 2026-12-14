@@ -1,49 +1,46 @@
 export function PartnerLogos() {
   return (
-    <div className="grid grid-cols-2 items-center gap-8 sm:grid-cols-3 md:grid-cols-5">
-      {/* Northstar */}
-      <div className="flex items-center justify-center gap-2 text-muted/80 transition-colors hover:text-ink">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
-        </svg>
-        <span className="text-lg font-bold tracking-tight">northstar</span>
-      </div>
-
-      {/* Timberline */}
-      <div className="flex items-center justify-center gap-2 text-muted/80 transition-colors hover:text-ink">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 3L4 19H20L12 3ZM12 8.5L16.2 17H7.8L12 8.5Z" />
-        </svg>
-        <span className="text-lg font-bold tracking-tight">Timberline</span>
-      </div>
-
-      {/* Clearwater */}
-      <div className="flex items-center justify-center gap-2 text-muted/80 transition-colors hover:text-ink">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
-          <path d="M3 12C5.5 8.5 8.5 8.5 11 12C13.5 15.5 16.5 15.5 19 12" strokeLinecap="round" />
-          <path d="M5 17C7.5 14 10.5 14 13 17C15.5 20 18.5 20 21 17" strokeLinecap="round" />
-        </svg>
-        <span className="text-lg font-bold tracking-tight">Clearwater</span>
-      </div>
-
-      {/* Fieldwork */}
-      <div className="flex items-center justify-center gap-2 text-muted/80 transition-colors hover:text-ink">
+    <div className="grid grid-cols-2 items-center gap-7 sm:grid-cols-3 md:grid-cols-5">
+      {/* Razorpay */}
+      <div className="flex items-center justify-center gap-2 text-muted transition-colors hover:text-ink">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <rect x="3" y="3" width="8" height="8" rx="2" />
-          <rect x="13" y="3" width="8" height="8" rx="2" opacity="0.55" />
-          <rect x="3" y="13" width="8" height="8" rx="2" opacity="0.55" />
-          <rect x="13" y="13" width="8" height="8" rx="2" />
+          <path d="M14.5 2L7.5 14H12.5L9.5 22L17.5 9.5H12.5L14.5 2Z" />
         </svg>
-        <span className="text-lg font-bold tracking-tight">Fieldwork</span>
+        <span className="text-base font-extrabold tracking-tight sm:text-lg">Razorpay</span>
       </div>
 
-      {/* Harborline */}
-      <div className="col-span-2 flex items-center justify-center gap-2 text-muted/80 transition-colors hover:text-ink sm:col-span-1">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" fillOpacity="0.2" />
-          <circle cx="12" cy="12" r="4.5" />
+      {/* Mamaearth */}
+      <div className="flex items-center justify-center gap-2 text-muted transition-colors hover:text-ink">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+          <path d="M12 20C16.5 20 19.5 16.5 19.5 11.5C19.5 7 16 4 12 4C8 4 4.5 7 4.5 11.5C4.5 16.5 7.5 20 12 20Z" />
+          <path d="M12 8C10 10.5 10 14 12 16C14 14 14 10.5 12 8Z" fill="currentColor" stroke="none" />
         </svg>
-        <span className="text-lg font-bold tracking-tight">Harborline</span>
+        <span className="text-base font-extrabold tracking-tight sm:text-lg">mamaearth</span>
+      </div>
+
+      {/* boAt */}
+      <div className="flex items-center justify-center gap-2 text-muted transition-colors hover:text-ink">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3L4 19H20L12 3ZM12 9.5L15.4 16.5H8.6L12 9.5Z" />
+        </svg>
+        <span className="text-base font-extrabold tracking-tight sm:text-lg">boAt</span>
+      </div>
+
+      {/* CRED */}
+      <div className="flex items-center justify-center gap-2 text-muted transition-colors hover:text-ink">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+          <path d="M4 5H20V13C20 17.5 16.5 20 12 21C7.5 20 4 17.5 4 13V5Z" />
+          <path d="M9 10.5H15M9 14H13" strokeLinecap="round" />
+        </svg>
+        <span className="text-base font-extrabold tracking-widest sm:text-lg">CRED</span>
+      </div>
+
+      {/* Zepto */}
+      <div className="col-span-2 flex items-center justify-center gap-2 text-muted transition-colors hover:text-ink sm:col-span-1">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
+          <path d="M5 7H19L6 17H19" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        <span className="text-base font-extrabold tracking-tight sm:text-lg">zepto</span>
       </div>
     </div>
   );

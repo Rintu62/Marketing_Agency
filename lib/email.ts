@@ -67,8 +67,11 @@ export async function sendLeadNotification(payload: LeadEmailPayload): Promise<{
 }> {
   const rawToEmail = process.env.CONTACT_TO_EMAIL?.trim();
   const smtpUser = process.env.SMTP_USER?.trim();
+  const fallbackConfigEmail = siteConfig.company.emails.find(Boolean);
   const toEmail =
-    !isPlaceholder(rawToEmail) ? rawToEmail : smtpUser || undefined;
+    !isPlaceholder(rawToEmail)
+      ? rawToEmail
+      : smtpUser || fallbackConfigEmail || undefined;
 
   if (!toEmail) {
     console.warn("CONTACT_TO_EMAIL is not configured; skipping lead email notification.");

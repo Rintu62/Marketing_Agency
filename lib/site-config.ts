@@ -44,20 +44,52 @@ export interface TestimonialItem {
   photoAlt: string;
 }
 
+export interface CreatorProfile {
+  id: string;
+  name: string;
+  role: string;
+  niche: string;
+  platform: string;
+  subscribers: string;
+  avgViews: string;
+  location: string;
+  bio: string;
+  photo: string;
+  photoAlt: string;
+  youtubeUrl?: string;
+  instagramUrl?: string;
+  facebookUrl?: string;
+  linkedinUrl?: string;
+  quoraUrl?: string;
+}
+
+export interface TeamSpecialist {
+  name: string;
+  role: string;
+  bio: string;
+  highlights: string[];
+  image: string;
+  socials: {
+    label: string;
+    href: string;
+    platform: "instagram" | "youtube" | "facebook" | "linkedin" | "quora";
+  }[];
+}
+
 export const siteConfig = {
   company: {
     name: "Abhi Media",
     legalName: "Abhi Digital Marketing LLC",
-    tagline: "Search, Paid Media & Web Studio",
+    tagline: "Influencer Marketing & Creator Growth Studio",
     description:
-      "We help B2B and consumer brands earn compounding organic traffic, profitable paid acquisition, and faster conversion-focused websites.",
+      "YouTube and Instagram influencer marketing for brands, run by creators who know how audiences actually buy.",
     foundedYear: 2023,
     addressLine1: "NH 39, Daltonganj",
-    addressLine2: "Ranchi,822113",
-    fullAddress: "Naudiha Bazar, Ranchi(Jharkand), 834001",
+    addressLine2: "Ranchi, 822113",
+    fullAddress: "Naudiha Bazar, Ranchi (Jharkhand), 834001",
     phones: ["+91 8235413430", "+91 9341408181"],
-    emails: ["", "abhaybusiness095@gmail.com"],
-    hours: "Mon – Fri, 9:00 AM – 6:00 PM CST",
+    emails: ["abhaybusiness095@gmail.com"],
+    hours: "Mon – Fri, 9:00 AM – 6:00 PM IST",
   },
   navLinks: [
     { label: "Home", href: "/" },
@@ -73,39 +105,151 @@ export const siteConfig = {
     { label: "YouTube", href: "https://youtube.com", key: "youtube" },
   ],
   hero: {
-    badge: "The Next Level Marketing your brand",
+    badge: "The Next Level Marketing for Your Brand",
     headline: "Connect Your Brand With Creators Your Audience Trusts",
-    description:"We match brands with the right creators, manage the collaboration end to end, and report what actually worked. No guesswork, no hidden fees.",
-    primaryCta: { label: "Start Ranking Now", href: "/contact" },
-    secondaryCta: { label: "Contact Now", href: "/services" },
+    description:
+      "We match brands with the right creators, manage the collaboration end to end, and report what actually worked. No guesswork, no hidden fees.",
+    primaryCta: { label: "Start Campaign Now", href: "/contact" },
+    secondaryCta: { label: "View Services", href: "/services" },
     image: "/images/hero-strategist.jpg",
     imageAlt: "Marketing strategist working on a laptop",
-    floatingStats: {
-      topCard: {
-        label: "Austin, TX",
-        value: "12,840",
-        sublabel: "Monthly Organic Leads",
-        thumb: "/images/hero-metric-thumb.jpg",
-      },
-      bottomCard: {
-        headline: "4,532,234",
-        badge: "+34% YoY",
-        bars: [
-          { label: "Organic", pct: 86 },
-          { label: "Paid", pct: 64 },
-          { label: "Direct", pct: 52 },
-          { label: "Referral", pct: 38 },
-        ],
-      },
+    directoryCard: {
+      eyebrow: "Creator Roster",
+      headline: "2,000+ creators, one point of contact",
+      note: "Selected YouTube & Instagram creators we run verified campaigns with across India.",
+      totalLabel: "2,000+",
     },
   },
   trustedCompanies: [
-    { name: "Northstar", key: "northstar" },
-    { name: "Timberline", key: "timberline" },
-    { name: "Clearwater", key: "clearwater" },
-    { name: "Fieldwork", key: "fieldwork" },
-    { name: "Harborline", key: "harborline" },
+    { name: "Razorpay", key: "razorpay" },
+    { name: "Mamaearth", key: "mamaearth" },
+    { name: "boAt", key: "boat" },
+    { name: "CRED", key: "cred" },
+    { name: "Zepto", key: "zepto" },
   ],
+  creators: [
+    {
+      id: "kanahya-luthra",
+      name: "Kanahya Luthra",
+      role: "Tech & SaaS Creator",
+      niche: "Tech, SaaS & Growth",
+      platform: "YouTube & Instagram",
+      subscribers: "185K subscribers",
+      avgViews: "62K avg views",
+      location: "Delhi NCR",
+      bio: "Breaks down digital tools, SaaS products, and creator-led growth strategies for founders and students. Shares weekly deep-dive tutorials and honest product reviews. Trusted by B2B and consumer tech brands.",
+      photo: "/images/about-creator-left.jpg",
+      photoAlt: "Kanahya Luthra, Tech and SaaS Creator",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "rakshita-yadav",
+      name: "Rakshita Yadav",
+      role: "Lifestyle & Education Creator",
+      niche: "Education, Lifestyle & D2C",
+      platform: "YouTube & Instagram",
+      subscribers: "240K subscribers",
+      avgViews: "88K avg views",
+      location: "Jaipur, India",
+      bio: "Creates high-retention storytelling videos covering career prep, daily routines, and consumer brands. Known for authentic product integrations that drive real clicks. Consistently delivers strong conversion rates.",
+      photo: "/images/about-creator-right.jpg",
+      photoAlt: "Rakshita Yadav, Lifestyle and Education Creator",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "abhay-sharma",
+      name: "Abhay",
+      role: "YouTuber & Campaign Strategist",
+      niche: "Creator Economy & Marketing",
+      platform: "YouTube & Instagram",
+      subscribers: "140K subscribers",
+      avgViews: "48K avg views",
+      location: "Ranchi, Jharkhand",
+      bio: "2+ years YouTuber and influencer marketing strategist helping brands run clean creator integrations. Bridges the gap between brand briefs and natural creator storytelling. Focused on measurable campaign ROI.",
+      photo: "/images/team-member-1.jpg",
+      photoAlt: "Abhay, YouTuber and Influencer Marketing Strategist",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+      facebookUrl: "https://facebook.com",
+    },
+    {
+      id: "rohan-verma",
+      name: "Rohan Verma",
+      role: "Finance & Startup Creator",
+      niche: "Fintech & Personal Finance",
+      platform: "YouTube",
+      subscribers: "310K subscribers",
+      avgViews: "110K avg views",
+      location: "Bengaluru, India",
+      bio: "Explains personal finance, investing apps, and Indian startups in clear everyday Hindi and English. Helps fintech and SaaS brands earn long-term user trust. Strong desktop and mobile buyer audience.",
+      photo: "/images/about-creator-left2.jpg",
+      photoAlt: "Rohan Verma, Finance and Startup Creator",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "kabir-mehta",
+      name: "Kabir Mehta",
+      role: "Gadget & App Reviewer",
+      niche: "Consumer Tech & D2C",
+      platform: "YouTube & Reels",
+      subscribers: "195K subscribers",
+      avgViews: "74K avg views",
+      location: "Mumbai, India",
+      bio: "Tests consumer electronics, audio gear, and productivity apps with crisp studio visuals. Known for straightforward pros-and-cons breakdowns viewers trust before buying. Ideal for product launches and festive drops.",
+      photo: "/images/about-creator-right2.jpg",
+      photoAlt: "Kabir Mehta, Gadget and App Reviewer",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "priya-nair",
+      name: "Priya Nair",
+      role: "Wellness & D2C Storyteller",
+      niche: "Skincare, Food & Lifestyle",
+      platform: "Instagram & YouTube",
+      subscribers: "160K followers",
+      avgViews: "55K avg views",
+      location: "Pune, India",
+      bio: "Produces relatable short-form Reels and YouTube Shorts for clean beauty, nutrition, and D2C wellness brands. Focuses on honest 30-day usage stories. High save and share rate among urban shoppers.",
+      photo: "/images/testimonials-client-3.jpg",
+      photoAlt: "Priya Nair, Wellness and D2C Storyteller",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "ananya-singh",
+      name: "Ananya Singh",
+      role: "Productivity & Career Creator",
+      niche: "EdTech & Career Growth",
+      platform: "YouTube & LinkedIn",
+      subscribers: "125K subscribers",
+      avgViews: "41K avg views",
+      location: "Hyderabad, India",
+      bio: "Guides college graduates and early-career professionals on skills, internships, and upskilling cohorts. Delivers high click-through rates for EdTech platforms and software tools.",
+      photo: "/images/testimonials-client-1.jpg",
+      photoAlt: "Ananya Singh, Productivity and Career Creator",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+    {
+      id: "vikram-joshi",
+      name: "Vikram Joshi",
+      role: "Auto & Outdoor Creator",
+      niche: "Mobility, Travel & Gear",
+      platform: "YouTube",
+      subscribers: "275K subscribers",
+      avgViews: "95K avg views",
+      location: "Chandigarh, India",
+      bio: "Documents road trips, EV comparisons, and rugged travel gear across North India. Delivers deep audience retention for automotive, travel, and lifestyle campaigns.",
+      photo: "/images/testimonials-client-2.jpg",
+      photoAlt: "Vikram Joshi, Auto and Outdoor Creator",
+      youtubeUrl: "https://youtube.com",
+      instagramUrl: "https://instagram.com",
+    },
+  ] satisfies CreatorProfile[],
   aboutIntro: {
     badgeText: "CREATORS • BRANDS • BETTER TOGETHER • ",
     heading: "Good Partnerships Beat Loud Ads",
@@ -113,27 +257,44 @@ export const siteConfig = {
       "Brands want reach people believe. Creators want fair deals with brands they actually like. We sit in the middle, handle the matching, briefs, contracts and payments, so both sides can focus on the work.",
     ctaLabel: "Know More About Us",
     ctaHref: "/about",
-    leftCreator: {
-      name: " Kanahya Luthra",
-      role: "Founder & Principal SEO",
-      bio: "Leads technical SEO audits and search architecture for fast-growing brands. Shares weekly ranking breakdowns and organic growth case studies online. Helps teams turn search traffic into steady inbound leads.",
-      photo: "/images/about-creator-left.jpg",
-      photoAlt: " Kanahya Luthra, Founder and Principal SEO",
-      youtubeUrl: "https://youtube.com",
-      instagramUrl: "https://instagram.com",
-    },
-    rightCreator: {
-      name: "Rakshita Yadav",
-      role: "Paid Media & Creative Lead",
-      bio: "Manages Google Ads, YouTube campaigns, and high-converting landing pages. Publishes ad teardown reels and creative testing playbooks every week. Focused on cutting wasted spend and scaling ROI.",
-      photo: "/images/about-creator-right.jpg",
-      photoAlt: "Rakshita Yadav, Paid Media and Creative Lead",
-      youtubeUrl: "https://youtube.com",
-      instagramUrl: "https://instagram.com",
-    },
+    otherButtonLabel: "Other",
   },
+  specialists: [
+    {
+      name: "Abhay",
+      role: "Co-Founder & Creator Partnerships Lead",
+      bio: "2+ years active YouTuber and social media & influencer marketing specialist. Works directly with brands and creators to plan authentic YouTube integrations, negotiate fair deliverables, and ensure every campaign drives real audience trust.",
+      highlights: [
+        "2+ Years YouTube & Creator Economy Experience",
+        "End-to-End Influencer Campaign Execution",
+        "Creator Matching, Scripting & Brand Deals",
+      ],
+      image: "/images/team-member-1.jpg",
+      socials: [
+        { label: "Instagram", href: "https://instagram.com", platform: "instagram" },
+        { label: "YouTube", href: "https://youtube.com", platform: "youtube" },
+        { label: "Facebook", href: "https://facebook.com", platform: "facebook" },
+      ],
+    },
+    {
+      name: "RiGu",
+      role: "Co-Founder, Design & Web Engineering Lead",
+      bio: "1+ year building fast, accessible Next.js marketing websites, campaign landing pages, and conversion systems. Combines clean UI craft with practical technical SEO so traffic from creator campaigns turns into measurable leads.",
+      highlights: [
+        "Next.js, TypeScript & Conversion UI Systems",
+        "High-Speed Landing Pages & Technical SEO",
+        "Analytics, Lead Routing & Funnel Engineering",
+      ],
+      image: "/images/team-member-2.jpg",
+      socials: [
+        { label: "LinkedIn", href: "https://linkedin.com", platform: "linkedin" },
+        { label: "Instagram", href: "https://instagram.com", platform: "instagram" },
+        { label: "Quora", href: "https://quora.com", platform: "quora" },
+      ],
+    },
+  ] satisfies TeamSpecialist[],
   servicesSection: {
-    heading: "What We Do for Brands  and Creators",
+    heading: "What We Do for Brands and Creators",
     subtitle:
       "Four services, one team, so your collaboration doesn't fall apart between handoffs.",
     ctaLabel: "View More Services",
@@ -141,116 +302,113 @@ export const siteConfig = {
   },
   services: [
     {
-      slug: "Influencer Marketing",
+      slug: "influencer-marketing",
       title: "Influencer Marketing",
       shortTitle: "Influencer Marketing",
       shortDescription:
         "Research-backed campaigns that put your brand in front of creators your audience already trusts. Small or big, we pick the creator who fits your goal.",
       fullDescription:
-        "Our SEO practice pairs deep technical engineering with intent-driven content. We clean up crawl waste, structure topic clusters around buyer searches, and earn relevant authority links so organic traffic compounds month over month.",
+        "We research audience demographics, engagement authenticity, and past brand integration performance before shortlisting a single channel. From briefing and scripting to live tracking, we manage the campaign end to end.",
       tint: "clay",
-      iconKey: "web",
+      iconKey: "social",
       featuredOnHome: true,
-      timeline: "3–6 months for compounding traction",
+      timeline: "Launch first creator integrations in 10–14 days",
       deliverables: [
-        "Careful creator matching",
-        "Full campaign handling, brief to post",
-        "Clear results and insights reports",
-    
+        "Careful creator matching & audience authenticity check",
+        "Full campaign handling, brief to live post",
+        "Clear results, clicks, and conversion insights reports",
       ],
       outcomes: [
-        { label: "Avg. Organic Lead Lift", value: "+142%" },
-        { label: "Crawl Health Score", value: "98/100" },
-        { label: "Retention Rate", value: "94%" },
+        { label: "Avg. Campaign ROI", value: "3.8x" },
+        { label: "Verified Creators", value: "2,000+" },
+        { label: "On-Time Delivery", value: "96%" },
       ],
       process: [
         {
-          step: "Technical Baseline",
-          detail: "Fix indexation errors, redirect chains, duplicate templates, and mobile speed.",
+          step: "Goal & Budget Fit",
+          detail: "Align target audience, deliverables, and creator tiers with your unit economics.",
         },
         {
-          step: "Intent Mapping",
-          detail: "Prioritize high-intent commercial keywords tied directly to your core offers.",
+          step: "Vetted Shortlist",
+          detail: "Handpick creators with real engagement and genuine category alignment.",
         },
         {
-          step: "Editorial & Authority",
-          detail: "Publish deeply researched pages and build credible digital PR citations.",
+          step: "Go Live & Report",
+          detail: "Review drafts, publish integrations, and deliver clean performance reporting.",
         },
       ],
     },
     {
-      slug: "Talent Management",
+      slug: "talent-management",
       title: "Talent Management",
       shortTitle: "Talent Management",
       shortDescription:
         "We guide creators who are ready to level up, helping them build a strong brand, earn more from their audience and sign deals that take their careers forward.",
       fullDescription:
-        "Paid media works best when waste is cut ruthlessly. We rebuild bloated ad accounts around exact-match buyer intent, negative keyword hygiene, dedicated landing pages, and weekly bid calibration.",
+        "Creators should focus on making great videos while we handle brand outreach, rate negotiation, contracts, and timely invoicing. We build long-term brand partnerships instead of one-off low-ball sponsorships.",
       tint: "slate",
-      iconKey: "web",
+      iconKey: "content",
       featuredOnHome: true,
-      timeline: "First qualified leads within 14 days",
+      timeline: "Ongoing creator representation",
       deliverables: [
-        "Smart brand deal negotiation",
-        "Career planning and growth",
-        "Content and ownership support",
-        
+        "Smart brand deal sourcing & rate negotiation",
+        "Long-term career planning and positioning",
+        "Contract review and payment follow-up support",
       ],
       outcomes: [
-        { label: "Avg. CPA Reduction", value: "-31%" },
-        { label: "Tracked ROAS", value: "4.2x" },
-        { label: "Wasted Spend Cut", value: "28%" },
+        { label: "Avg. Deal Value Lift", value: "+65%" },
+        { label: "Repeat Brand Deals", value: "78%" },
+        { label: "Payout Reliability", value: "100%" },
       ],
       process: [
         {
-          step: "Account Cleanup",
-          detail: "Audit historical search terms to stop budget leaking into irrelevant queries.",
+          step: "Channel Positioning",
+          detail: "Package your media kit, audience insights, and rate card professionally.",
         },
         {
-          step: "Campaign Rebuild",
-          detail: "Group tight themes with tailored ad copy and matched landing experiences.",
+          step: "Inbound & Outbound Deals",
+          detail: "Screen inbound offers and pitch aligned brands directly.",
         },
         {
-          step: "Weekly Optimization",
-          detail: "Adjust bids, pause underperformers, and scale winning ad groups profitably.",
+          step: "Smooth Execution",
+          detail: "Manage briefs, timelines, approvals, and on-time creator payouts.",
         },
       ],
     },
     {
-      slug: "Brand Strategy",
+      slug: "brand-strategy",
       title: "Brand Strategy",
       shortTitle: "Brand Strategy",
       shortDescription:
         "We look past likes and views and build stories that bring real business results. Plan first, always.",
       fullDescription:
-        "We turn scattered social profiles into a steady distribution engine. From founder thought leadership on LinkedIn to product storytelling on Instagram, every post has a clear audience and measurable goal.",
+        "Views only matter when they reach buyers who care. We map messaging angles, landing experiences, and creator storytelling formats that turn attention into measurable signups and sales.",
       tint: "sand",
-      iconKey: "web",
+      iconKey: "analytics",
       featuredOnHome: true,
-      timeline: "Monthly sprint cycles",
+      timeline: "2-week strategy sprint + monthly execution",
       deliverables: [
-        "Social media planning",
-        "Finding the right audience",
-        "Results-focused execution",
-        
+        "Creator-led messaging & offer positioning",
+        "Finding the right audience segments & niches",
+        "Results-focused campaign execution roadmap",
       ],
       outcomes: [
         { label: "Engagement Growth", value: "+185%" },
-        { label: "Retargeting CTR", value: "2.4%" },
-        { label: "Monthly Output", value: "20+ Assets" },
+        { label: "Click-Through Lift", value: "2.4x" },
+        { label: "Repeat Campaigns", value: "85%" },
       ],
       process: [
         {
           step: "Audience Positioning",
-          detail: "Define content pillars your buyers actually read, save, and share.",
+          detail: "Define messaging hooks your target buyers actually remember and act on.",
         },
         {
-          step: "Creative Production",
-          detail: "Batch design and copywriting two weeks ahead for smooth approvals.",
+          step: "Creative Angles",
+          detail: "Build clear talking points that sound natural in each creator's own voice.",
         },
         {
-          step: "Amplify & Measure",
-          detail: "Boost top organic posts to warm audiences and track assisted conversions.",
+          step: "Measure & Refine",
+          detail: "Track UTM links, promo codes, and assisted conversions across waves.",
         },
       ],
     },
@@ -261,7 +419,7 @@ export const siteConfig = {
       shortDescription:
         "Fast, accessible, conversion-focused websites engineered with clean code so visitors act instead of bouncing.",
       fullDescription:
-        "Traffic means very little if your site feels slow or confusing. We design and build custom marketing websites in Next.js with sharp typography, clear messaging hierarchy, and fast Core Web Vitals out of the box.",
+        "Traffic from creator campaigns means very little if your landing page feels slow or confusing. We design and build custom marketing websites in Next.js with sharp typography, clear messaging hierarchy, and fast Core Web Vitals out of the box.",
       tint: "mint",
       iconKey: "web",
       featuredOnHome: true,
@@ -292,82 +450,6 @@ export const siteConfig = {
         },
       ],
     },
-    // {
-    //   slug: "content-marketing",
-    //   title: "Content Marketing & Editorial",
-    //   shortTitle: "Content Marketing",
-    //   shortDescription:
-    //     "Research-backed articles, comparison guides, and case studies written by subject-matter writers.",
-    //   fullDescription:
-    //     "We interview your internal experts and turn real customer questions into authoritative articles, playbooks, and comparison pages that rank in search and support your sales team.",
-    //   tint: "sand",
-    //   iconKey: "content",
-    //   featuredOnHome: false,
-    //   timeline: "Ongoing monthly retainers",
-    //   deliverables: [
-    //     "Quarterly editorial roadmap mapped to buyer stages",
-    //     "Subject-matter interviews and original research briefs",
-    //     "Long-form guides, comparison pages, and customer case studies",
-    //     "Internal linking architecture and content refreshes",
-    //   ],
-    //   outcomes: [
-    //     { label: "Pipeline Assisted", value: "3.1x" },
-    //     { label: "Avg. Read Time", value: "4m 20s" },
-    //     { label: "Top-3 Rankings", value: "48+" },
-    //   ],
-    //   process: [
-    //     {
-    //       step: "Topic Discovery",
-    //       detail: "Combine sales call transcripts with search demand to pick high-impact topics.",
-    //     },
-    //     {
-    //       step: "Draft & Review",
-    //       detail: "Write accurate, plain-spoken drafts grounded in your real product proof.",
-    //     },
-    //     {
-    //       step: "Distribute & Refresh",
-    //       detail: "Repurpose key pieces for newsletters and keep winning pages updated quarterly.",
-    //     },
-    //   ],
-    // },
-    // {
-    //   slug: "analytics-and-cro",
-    //   title: "Analytics & Conversion Optimization",
-    //   shortTitle: "Analytics & CRO",
-    //   shortDescription:
-    //     "Clean GA4 tracking, heatmaps, and structured A/B experiments to convert more of the traffic you already have.",
-    //   fullDescription:
-    //     "Guesswork is expensive. We instrument reliable event tracking across forms, checkouts, and phone calls, then run disciplined landing-page experiments to raise conversion rates steadily.",
-    //   tint: "slate",
-    //   iconKey: "analytics",
-    //   featuredOnHome: false,
-    //   timeline: "2-week audit + monthly testing",
-    //   deliverables: [
-    //     "GA4, Tag Manager & server-side conversion event setup",
-    //     "Funnel drop-off and session recording diagnostics",
-    //     "Monthly hypothesis backlog and A/B split testing",
-    //     "Executive monthly revenue & lead-quality scorecard",
-    //   ],
-    //   outcomes: [
-    //     { label: "Form Completion Lift", value: "+38%" },
-    //     { label: "Tracking Accuracy", value: "99%" },
-    //     { label: "Tests Shipped", value: "4 / mo" },
-    //   ],
-    //   process: [
-    //     {
-    //       step: "Measurement Audit",
-    //       detail: "Verify every form, button, and revenue event fires cleanly without duplicates.",
-    //     },
-    //     {
-    //       step: "Friction Analysis",
-    //       detail: "Pinpoint where high-intent visitors hesitate or abandon key pages.",
-    //     },
-    //     {
-    //       step: "Controlled Tests",
-    //       detail: "Ship focused headline, layout, and offer tests backed by statistical confidence.",
-    //     },
-    //   ],
-    // },
   ] satisfies ServiceItem[],
   valueSection: {
     heading: "Every Collaboration Starts With a Clear Goal",
@@ -377,7 +459,7 @@ export const siteConfig = {
       eyebrow: "Our Value",
       title: "How We Drive Measurable Business Growth",
       description:
-        "We treat every marketing dollar like our own. Instead of locking clients into rigid templates, we build focused campaigns around the channels that actually move revenue.",
+        "We treat every marketing dollar like our own. Instead of locking clients into rigid templates, we build focused campaigns around the channels and creators that actually move revenue.",
       ctaLabel: "Learn More",
       ctaHref: "/about",
       image: "/images/value-team.jpg",
@@ -400,8 +482,7 @@ export const siteConfig = {
   },
   benefitsSection: {
     heading: "Why Brands and Creators Work With Us",
-    subtitle:
-      "Everything needed for a collaboration, under one roof.",
+    subtitle: "Everything needed for a collaboration, under one roof.",
     panels: [
       {
         id: "web-design",
@@ -453,7 +534,7 @@ export const siteConfig = {
         title: "Email & Lifecycle",
         verticalLabel: "Email Marketing",
         description:
-          "Nurture newsletter subscribers and trial signups with timely, useful emails that drive repeat purchases.",
+          "Nurture leads and trial signups with timely, useful emails that drive repeat purchases.",
         image: "/images/benefits-email.jpg",
         alt: "Email lifecycle workflow being tested on laptop",
       },
@@ -462,7 +543,7 @@ export const siteConfig = {
         title: "Analytics & Reporting",
         verticalLabel: "Analytics & Reporting",
         description:
-          "Connect ad clicks and search rankings directly to CRM pipeline so every decision rests on clean data.",
+          "Connect creator integrations, ad clicks, and search rankings directly to pipeline so every decision rests on clean data.",
         image: "/images/benefits-analytics.jpg",
         alt: "Monthly performance review and attribution charts",
       },
@@ -471,7 +552,7 @@ export const siteConfig = {
   testimonialsSection: {
     heading: "What Our Partners Say",
     subtitle:
-      "Hear directly from founders and marketing leads who partnered with Abhi for search, paid media, and web builds.",
+      "Hear directly from founders and marketing leads who partnered with Abhi Media for creator campaigns and web builds.",
     items: [
       {
         id: "review-1",
@@ -479,7 +560,7 @@ export const siteConfig = {
         role: "VP of Marketing",
         company: "Clearwater Logistics",
         quote:
-          "Working with Abhi rebuilt our entire organic pipeline. Within five months, qualified inbound demo requests doubled and our cost per acquisition dropped by a third.",
+          "Working with Abhi Media rebuilt our entire inbound pipeline. Within five months, qualified demo requests doubled and our cost per acquisition dropped by a third.",
         rating: 5,
         photo: "/images/testimonials-client-1.jpg",
         photoAlt: "Portrait of Clearwater Logistics marketing team member",
@@ -490,7 +571,7 @@ export const siteConfig = {
         role: "Founder",
         company: "Timberline Goods",
         quote:
-          "They cut wasted ad spend in week one and rebuilt our product landing pages with remarkable care. Communication is direct, fast, and backed by real numbers.",
+          "They cut wasted ad spend in week one and matched us with creators whose audiences actually bought our products. Communication is direct, fast, and backed by real numbers.",
         rating: 5,
         photo: "/images/testimonials-client-2.jpg",
         photoAlt: "Portrait of Timberline Goods client partner",
@@ -501,7 +582,7 @@ export const siteConfig = {
         role: "Head of Growth",
         company: "Fieldwork Software",
         quote:
-          "Unlike agencies that hand you off to junior coordinators, Abhi put senior technical SEOs and designers on our account from day one. Worth every penny.",
+          "Unlike agencies that hand you off to junior coordinators, Abhi Media put senior strategists and developers on our account from day one. Worth every penny.",
         rating: 5,
         photo: "/images/testimonials-client-3.jpg",
         photoAlt: "Portrait of Fieldwork Software growth lead",
@@ -527,7 +608,7 @@ export const siteConfig = {
   contactSection: {
     heading: "Get In Touch With Us Today",
     subtitle:
-      "Tell us if you're a brand or a creator. We'll reply within [1-2] business days.",
+      "Tell us if you're a brand or a creator. We'll reply within 1–2 business days.",
     infoTitle: "Contact Info",
     infoDescription:
       "Tell us what you are trying to grow and where things feel stuck. No high-pressure sales pitch—just a practical conversation.",
@@ -536,9 +617,9 @@ export const siteConfig = {
       "Fill out the form below to book your complimentary 30-minute audit and consultation.",
   },
   ctaBanner: {
-    heading: "Ready to Take Your Search & Growth Strategy Forward?",
+    heading: "Ready to Take Your Creator & Growth Strategy Forward?",
     description:
-      "Get a clear, prioritized 90-day audit of your website, search rankings, and paid campaigns—with zero obligation.",
+      "Get a clear, prioritized 90-day roadmap for your brand campaigns, creator partnerships, and website—with zero obligation.",
     ctaLabel: "Free Consultation",
     ctaHref: "/contact",
   },
@@ -547,7 +628,7 @@ export const siteConfig = {
       { label: "Our Blog", href: "/blog" },
       { label: "About Us", href: "/about" },
       { label: "Services", href: "/services" },
-      { label: "PPC & Search", href: "/services/pay-per-click-advertising" },
+      { label: "Influencer Marketing", href: "/services/influencer-marketing" },
       { label: "Testimonials", href: "/#testimonials" },
       { label: "Contact Us", href: "/contact" },
     ],
