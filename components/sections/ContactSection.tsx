@@ -37,6 +37,7 @@ export function ContactSection({ defaultService }: { defaultService?: string }) 
       : undefined;
   const turnstileRef = useRef<HTMLDivElement | null>(null);
   const widgetIdRef = useRef<string | null>(null);
+  const formLoadedAtRef = useRef<number>(Date.now());
 
   const [submitState, setSubmitState] = useState<{
     status: "idle" | "success" | "error";
@@ -59,6 +60,7 @@ export function ContactSection({ defaultService }: { defaultService?: string }) 
       serviceType: defaultService || "",
       message: "",
       turnstileToken: "",
+      websiteUrl: "",
     },
   });
 
@@ -75,6 +77,7 @@ export function ContactSection({ defaultService }: { defaultService?: string }) 
   }
 
   useEffect(() => {
+    formLoadedAtRef.current = Date.now();
     renderTurnstile();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -86,7 +89,10 @@ export function ContactSection({ defaultService }: { defaultService?: string }) 
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify({
+          ...values,
+          formLoadedAt: formLoadedAtRef.current,
+        }),
       });
 
       const result = (await response.json()) as { message?: string; error?: string };
@@ -346,6 +352,18 @@ export function ContactSection({ defaultService }: { defaultService?: string }) 
                       {errors.message.message}
                     </p>
                   )}
+                </div>
+
+                {/* Invisible honeypot field for bot detection */}
+                <div className="hidden" aria-hidden="true">
+                  <label htmlFor="websiteUrl">Website</label>
+                  <input
+                    id="websiteUrl"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    {...register("websiteUrl")}
+                  />
                 </div>
 
                 {turnstileSiteKey && (

@@ -4,6 +4,7 @@ import { contactSchema } from "@/lib/validation";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 import { sendLeadNotification } from "@/lib/email";
+import { detectSuspiciousPayload, reportSecurityEvent } from "@/lib/security";
 
 function isDatabaseConfigured(): boolean {
   const url = process.env.DATABASE_URL?.trim();
@@ -16,6 +17,12 @@ export async function POST(request: Request) {
     const rate = checkRateLimit(`contact:${clientIp}`, 5, 60_000);
 
     if (!rate.allowed) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/contact",
+        reason: "Rate limit exceeded (possible spam or flood attempt)",
+      });
       return NextResponse.json(
         { error: "Too many requests. Please wait a minute before trying again." },
         { status: 429 }
@@ -30,6 +37,38 @@ export async function POST(request: Request) {
       );
     }
 
+    const rawRecord = body as Record<string, unknown>;
+
+    // 1. Check Honeypot trap field (human users never see or fill this)
+    if (typeof rawRecord.websiteUrl === "string" && rawRecord.websiteUrl.trim().length > 0) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/contact",
+        reason: "Bot honeypot trap triggered",
+      });
+      return NextResponse.json(
+        { error: "Submission rejected." },
+        { status: 403 }
+      );
+    }
+
+    // 2. Check for SQL/XSS/script probe payloads before saving or emailing
+    const threatReason = detectSuspiciousPayload(rawRecord);
+    if (threatReason) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/contact",
+        reason: "Malicious payload blocked",
+        details: threatReason,
+      });
+      return NextResponse.json(
+        { error: "Invalid characters detected in form input." },
+        { status: 403 }
+      );
+    }
+
     const parsed = contactSchema.safeParse(body);
     if (!parsed.success) {
       const firstError =
@@ -40,8 +79,30 @@ export async function POST(request: Request) {
       );
     }
 
-    const { firstName, lastName, email, phone, serviceType, message, turnstileToken } =
-      parsed.data;
+    const {
+      firstName,
+      lastName,
+      email,
+      phone,
+      serviceType,
+      message,
+      turnstileToken,
+      formLoadedAt,
+    } = parsed.data;
+
+    // 3. Reject inhuman instant bot submissions (< 1.2 seconds)
+    if (typeof formLoadedAt === "number" && Date.now() - formLoadedAt < 1200) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/contact",
+        reason: "Automated instant bot submission (< 1.2s)",
+      });
+      return NextResponse.json(
+        { error: "Please take a moment before submitting the form." },
+        { status: 429 }
+      );
+    }
 
     const turnstile = await verifyTurnstileToken(turnstileToken, clientIp);
     if (!turnstile.valid) {

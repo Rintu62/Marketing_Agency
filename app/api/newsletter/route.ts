@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { newsletterSchema } from "@/lib/validation";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
+import { detectSuspiciousPayload, reportSecurityEvent } from "@/lib/security";
 
 export async function POST(request: Request) {
   try {
@@ -9,6 +10,12 @@ export async function POST(request: Request) {
     const rate = checkRateLimit(`newsletter:${clientIp}`, 8, 60_000);
 
     if (!rate.allowed) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/newsletter",
+        reason: "Rate limit exceeded on newsletter endpoint",
+      });
       return NextResponse.json(
         { error: "Too many attempts. Please wait a minute and try again." },
         { status: 429 }
@@ -20,6 +27,21 @@ export async function POST(request: Request) {
       return NextResponse.json(
         { error: "Invalid request payload." },
         { status: 400 }
+      );
+    }
+
+    const threatReason = detectSuspiciousPayload(body as Record<string, unknown>);
+    if (threatReason) {
+      await reportSecurityEvent({
+        request,
+        ip: clientIp,
+        route: "/api/newsletter",
+        reason: "Malicious payload blocked",
+        details: threatReason,
+      });
+      return NextResponse.json(
+        { error: "Invalid input detected." },
+        { status: 403 }
       );
     }
 

@@ -32,6 +32,8 @@ export const contactSchema = z.object({
     .min(10, "Please share a few details about your project (at least 10 characters).")
     .max(2000, "Message must be under 2,000 characters."),
   turnstileToken: z.string().optional(),
+  websiteUrl: z.string().optional(),
+  formLoadedAt: z.number().optional(),
 });
 
 export type ContactFormValues = z.infer<typeof contactSchema>;

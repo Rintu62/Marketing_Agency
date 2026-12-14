@@ -1,10 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { siteConfig, type ServiceTint } from "@/lib/site-config";
 import { PillButton } from "@/components/ui/PillButton";
-import {
-  ServiceIllustration,
-  StarburstAccent,
-} from "@/components/ui/ServiceIllustration";
+import { StarburstAccent } from "@/components/ui/ServiceIllustration";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { cn } from "@/lib/utils";
 
@@ -34,7 +33,7 @@ export function ServicesSection() {
           </p>
         </Reveal>
 
-        {/* 4 Equal Full-Height Color-Block Cards */}
+        {/* 4 Equal Full-Height Color-Block Cards with Relatable Center Image */}
         <Reveal delay={0.1} className="mt-12">
           <div className="grid grid-cols-1 overflow-hidden rounded-card border border-line/70 shadow-soft sm:grid-cols-2 lg:grid-cols-4">
             {featured.map((service) => (
@@ -42,21 +41,41 @@ export function ServicesSection() {
                 key={service.slug}
                 href={`/services/${service.slug}`}
                 className={cn(
-                  "group flex h-full flex-col items-center justify-between px-6 py-10 text-center transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand",
+                  "group flex h-full flex-col items-center justify-between px-6 py-8 text-center transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand",
                   tintClassMap[service.tint]
                 )}
               >
-                <h3 className="min-h-[3.25rem] text-lg font-bold leading-snug text-ink group-hover:text-brand-ink">
-                  {service.shortTitle}
-                </h3>
+                <div className="w-full">
+                  <h3 className="min-h-[3.25rem] text-lg font-bold leading-snug text-ink group-hover:text-brand-ink">
+                    {service.shortTitle}
+                  </h3>
 
-                <div className="my-7 transition-transform duration-200 group-hover:scale-105">
-                  <ServiceIllustration iconKey={service.iconKey} />
+                  <div className="relative my-5 h-36 w-full overflow-hidden rounded-panel border border-line/60 bg-card shadow-sm">
+                    <Image
+                      src={service.cardImage}
+                      alt={service.cardImageAlt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+
+                  <p className="text-sm leading-relaxed text-muted">
+                    {service.shortDescription}
+                  </p>
                 </div>
 
-                <p className="text-sm leading-relaxed text-muted">
-                  {service.shortDescription}
-                </p>
+                <ul className="mt-5 w-full space-y-2 border-t border-line/60 pt-4 text-left">
+                  {service.deliverables.slice(0, 3).map((item) => (
+                    <li key={item} className="flex items-start gap-2 text-xs leading-snug text-ink">
+                      <ChevronRight
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brand-ink"
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </Link>
             ))}
           </div>

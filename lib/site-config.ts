@@ -15,6 +15,8 @@ export interface ServiceItem {
   shortTitle: string;
   shortDescription: string;
   fullDescription: string;
+  cardImage: string;
+  cardImageAlt: string;
   tint: ServiceTint;
   iconKey: ServiceIconKey;
   featuredOnHome: boolean;
@@ -309,6 +311,8 @@ export const siteConfig = {
         "Research-backed campaigns that put your brand in front of creators your audience already trusts. Small or big, we pick the creator who fits your goal.",
       fullDescription:
         "We research audience demographics, engagement authenticity, and past brand integration performance before shortlisting a single channel. From briefing and scripting to live tracking, we manage the campaign end to end.",
+      cardImage: "/images/service-influencer.jpg",
+      cardImageAlt: "Social media creator campaign planning and analytics",
       tint: "clay",
       iconKey: "social",
       featuredOnHome: true,
@@ -346,6 +350,8 @@ export const siteConfig = {
         "We guide creators who are ready to level up, helping them build a strong brand, earn more from their audience and sign deals that take their careers forward.",
       fullDescription:
         "Creators should focus on making great videos while we handle brand outreach, rate negotiation, contracts, and timely invoicing. We build long-term brand partnerships instead of one-off low-ball sponsorships.",
+      cardImage: "/images/service-talent.jpg",
+      cardImageAlt: "Creator recording video content in studio for brand sponsorship",
       tint: "slate",
       iconKey: "content",
       featuredOnHome: true,
@@ -383,6 +389,8 @@ export const siteConfig = {
         "We look past likes and views and build stories that bring real business results. Plan first, always.",
       fullDescription:
         "Views only matter when they reach buyers who care. We map messaging angles, landing experiences, and creator storytelling formats that turn attention into measurable signups and sales.",
+      cardImage: "/images/service-strategy.jpg",
+      cardImageAlt: "Marketing strategists mapping brand campaign roadmap",
       tint: "sand",
       iconKey: "analytics",
       featuredOnHome: true,
@@ -420,6 +428,8 @@ export const siteConfig = {
         "Fast, accessible, conversion-focused websites engineered with clean code so visitors act instead of bouncing.",
       fullDescription:
         "Traffic from creator campaigns means very little if your landing page feels slow or confusing. We design and build custom marketing websites in Next.js with sharp typography, clear messaging hierarchy, and fast Core Web Vitals out of the box.",
+      cardImage: "/images/service-webdev.jpg",
+      cardImageAlt: "Developer building fast conversion-focused website code",
       tint: "mint",
       iconKey: "web",
       featuredOnHome: true,
@@ -482,70 +492,70 @@ export const siteConfig = {
   },
   benefitsSection: {
     heading: "Why Brands and Creators Work With Us",
-    subtitle: "Everything needed for a collaboration, under one roof.",
+    subtitle: "Seven parts of every creator collaboration handled cleanly under one roof.",
     panels: [
       {
-        id: "web-design",
-        title: "Website Design & Development",
-        verticalLabel: "Web Design & Dev",
+        id: "creator-matching",
+        title: "Vetted Creator Matching",
+        verticalLabel: "Creator Matching",
         description:
-          "Fast-loading pages, clear messaging, and accessible interfaces that turn curious visitors into booked calls.",
-        image: "/images/benefits-web-design.jpg",
-        alt: "Clean website wireframe and analytics dashboard on a monitor",
+          "We audit audience demographics, watch-time retention, and real engagement across 2,000+ creators so brands never waste budget on fake reach.",
+        image: "/images/benefits-creator-match.jpg",
+        alt: "Team reviewing creator audience metrics and channel fit",
       },
       {
-        id: "seo",
-        title: "Technical & Local SEO",
-        verticalLabel: "SEO",
+        id: "campaign-execution",
+        title: "End-to-End Campaign Handling",
+        verticalLabel: "Campaign Execution",
         description:
-          "Earn high-intent search visibility in your target markets with structured site architecture and clean technical hygiene.",
-        image: "/images/benefits-seo.jpg",
-        alt: "SEO strategist walking through search rankings with a client",
+          "From initial creator outreach and brief writing to draft reviews and go-live tracking, one team manages every step without missed deadlines.",
+        image: "/images/benefits-campaign-shoot.jpg",
+        alt: "Creator filming and editing brand integration video",
       },
       {
-        id: "ppc",
-        title: "PPC Advertising",
-        verticalLabel: "PPC Advertising",
+        id: "talent-management",
+        title: "Creator Talent Management",
+        verticalLabel: "Talent Management",
         description:
-          "Capture immediate demand on Google and LinkedIn with tight keyword controls and disciplined bid management.",
-        image: "/images/benefits-ppc.jpg",
-        alt: "Paid search specialist analyzing ad group performance",
+          "We help creators package their media kits, negotiate fair brand rates, and build recurring partnerships that grow long-term income.",
+        image: "/images/service-talent.jpg",
+        alt: "Creator recording studio session for brand partner",
       },
       {
-        id: "social",
-        title: "Social Media Marketing",
-        verticalLabel: "Social Media Marketing",
+        id: "youtube-reels",
+        title: "YouTube & Reels Production",
+        verticalLabel: "YouTube & Reels",
         description:
-          "Stay visible where your buyers spend time with purposeful creative, crisp copy, and targeted retargeting.",
+          "Dedicated YouTube integrations, Shorts, and Instagram Reels structured around hooks that keep viewers watching past the sponsor segment.",
         image: "/images/benefits-social.jpg",
-        alt: "Creative director planning social campaign assets",
+        alt: "Creator planning short-form social video campaign",
       },
       {
-        id: "content",
-        title: "Content Marketing",
-        verticalLabel: "Content Marketing",
+        id: "brand-strategy",
+        title: "Brand Strategy & Scripting",
+        verticalLabel: "Brand Strategy",
         description:
-          "Publish practical guides and comparison resources that answer real buyer questions and earn natural backlinks.",
+          "Clear talking points and product positioning tailored to each creator's natural voice so promotions feel helpful rather than scripted.",
         image: "/images/benefits-content.jpg",
-        alt: "Editorial team workshopping content strategy",
+        alt: "Strategists planning messaging and storyboards",
       },
       {
-        id: "email",
-        title: "Email & Lifecycle",
-        verticalLabel: "Email Marketing",
+        id: "contracts-payouts",
+        title: "Clear Contracts & Payouts",
+        verticalLabel: "Contracts & Payouts",
         description:
-          "Nurture leads and trial signups with timely, useful emails that drive repeat purchases.",
-        image: "/images/benefits-email.jpg",
-        alt: "Email lifecycle workflow being tested on laptop",
+          "Transparent usage rights, deliverable schedules, and verified milestone payouts protect both the brand and the creator on every deal.",
+        image: "/images/benefits-payouts.jpg",
+        alt: "Clean contract and invoice settlement tracking",
       },
       {
-        id: "analytics",
-        title: "Analytics & Reporting",
-        verticalLabel: "Analytics & Reporting",
+        id: "roi-reporting",
+        title: "ROI & Conversion Reporting",
+        verticalLabel: "ROI & Reporting",
         description:
-          "Connect creator integrations, ad clicks, and search rankings directly to pipeline so every decision rests on clean data.",
+          "Track UTM link clicks, promo code redemptions, and landing page signups per creator so you know exactly what drove sales.",
         image: "/images/benefits-analytics.jpg",
-        alt: "Monthly performance review and attribution charts",
+        alt: "Post-campaign attribution and ROI performance charts",
       },
     ] satisfies BenefitPanel[],
   },

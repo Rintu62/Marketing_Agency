@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Check } from "lucide-react";
+import { ArrowUpRight, ChevronRight } from "lucide-react";
 import { siteConfig, type ServiceTint } from "@/lib/site-config";
-import { ServiceIllustration } from "@/components/ui/ServiceIllustration";
 import { PillButton } from "@/components/ui/PillButton";
 import { CtaBannerSection } from "@/components/sections/CtaBannerSection";
 import { cn } from "@/lib/utils";
@@ -46,9 +46,15 @@ export default function ServicesPage() {
                 key={service.slug}
                 className="flex flex-col overflow-hidden rounded-card border border-line bg-canvas shadow-soft transition-shadow hover:shadow-card"
               >
-                <div className={cn("flex items-center justify-between px-6 py-7", tintMap[service.tint])}>
-                  <ServiceIllustration iconKey={service.iconKey} />
-                  <span className="rounded-full bg-card/90 px-3 py-1 text-xs font-semibold text-ink">
+                <div className={cn("relative h-48 w-full overflow-hidden", tintMap[service.tint])}>
+                  <Image
+                    src={service.cardImage}
+                    alt={service.cardImageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-cover"
+                  />
+                  <span className="absolute left-4 top-4 rounded-full bg-card/95 px-3 py-1 text-xs font-semibold text-ink shadow-sm">
                     {service.timeline}
                   </span>
                 </div>
@@ -62,7 +68,7 @@ export default function ServicesPage() {
                   <ul className="mt-5 flex-1 space-y-2 border-t border-line/70 pt-4">
                     {service.deliverables.slice(0, 3).map((item) => (
                       <li key={item} className="flex items-start gap-2 text-xs text-ink">
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-ink" aria-hidden="true" />
+                        <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-brand-ink" aria-hidden="true" />
                         <span>{item}</span>
                       </li>
                     ))}
