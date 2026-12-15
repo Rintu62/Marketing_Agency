@@ -22,6 +22,14 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.company.name}`,
   },
   description: siteConfig.company.description,
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icon", type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/apple-icon",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
