@@ -567,7 +567,7 @@ export const siteConfig = {
     items: [
       {
         id: "review-1",
-        name: "Rigu",
+        name: "Gudi",
         role: "VP of Marketing",
         company: "Clearwater Logistics",
         quote:
