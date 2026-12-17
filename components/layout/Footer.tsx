@@ -86,7 +86,7 @@ export function Footer() {
             <p>
               &copy; Copyright {new Date().getFullYear()} {siteConfig.company.legalName}. All rights reserved.
             </p>
-            <p className="mt-1">Created by RiGu</p>
+            <p className="mt-1">© 2026 | Crafted by RiGu</p>
           </div>
 
           <div className="flex items-center gap-6">
